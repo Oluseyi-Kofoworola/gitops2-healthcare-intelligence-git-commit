@@ -214,7 +214,7 @@ jobs:
           done
       
       - name: Upload binaries
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: production-binaries-${{ github.sha }}
           path: bin/
@@ -326,7 +326,7 @@ jobs:
           echo "✅ Compliance evidence generated"
       
       - name: Upload compliance evidence
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: compliance-evidence-${{ github.sha }}
           path: compliance-evidence/
